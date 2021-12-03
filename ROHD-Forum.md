@@ -12,6 +12,7 @@ Phone Conference ID: 617 784 485#
 
 ## Meeting Agendas & Minutes
 
-### December 8, 2021
+### December 8, 2021 @ 8AM Pacific Time
 - Kickoff meeting!
+- Discuss timeslot and frequency
 
