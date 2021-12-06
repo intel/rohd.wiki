@@ -1,4 +1,6 @@
-The ROHD Forum is a public periodic meeting to discuss topics related to ROHD.  This wiki page will include meeting minutes and agendas.
+The ROHD Forum is a public periodic meeting for users and developers to discuss topics related to ROHD.  The meeting is open to anyone to join!
+
+This wiki page will include meeting minutes and agendas.
 
 ## Joining the Meeting
 The meeting is hosted on a Microsoft Teams meeting.  You can join via Microsoft Teams or on the phone using the below instructions:
