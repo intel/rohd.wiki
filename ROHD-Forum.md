@@ -14,7 +14,66 @@ Phone Conference ID: 617 784 485#
 
 ## Meeting Agendas & Minutes
 
+### December 15, 2021 @ 8AM Pacific Time
+- Agenda TBD
+
 ### December 8, 2021 @ 8AM Pacific Time
 - Kickoff meeting!
+	- Introductions
+- Growing the community
+	- Twitter handle
+		- Nikhil can help acquire this
 - Discuss timeslot and frequency
-
+	- Weekly or every 2 weeks, skipping some in the holidays
+	- No complaints about 8AM Wednesdays Pacific Time
+- ROHD Repository Tour
+	- License
+	- Contributing guidelines
+	- Open Issues
+		- Interesting issues
+		- Good first issues
+	- Pull requests
+	- Discussions
+	- Actions
+	- Wiki
+- ROHD-VF
+- Current Development
+	- Randomized constraint solver
+	- Trackers
+	- Cosim
+	- Power-aware Simulation & UPF generation
+- Future Development
+	- CIRCT integration
+	- Registers & RAL
+	- Coverage
+	- HLS Integration (High Level Synthesis)
+		- HLS tools could be responsible to build something for ROHD to use
+		- ROHD could be part of the workflow, composition and configuration, parameterization, of something other than Verilog
+		- Input ROHD language is expressive enough for SV, not clear if it is enough for HLS
+			- Easy enough for simple operations (e.g. math operations), but is it reasonable for more complex things?
+		- Some examples of tools:
+			- https://github.com/google/xls
+			- https://github.com/cucapra/calyx
+			- https://github.com/cucapra/dahlia
+	- New Abstractions
+		- FSMs
+			- An example of FSM abstraction in JavaScript: https://github.com/StoneCypher/jssm
+	- Benchmarking
+	- Assertions
+	- Docker containers
+	- Clocking
+	- Analog & MSV
+	- Integration with backend flows
+	- Asynchronous designs
+- Future agenda topics
+	- Work related to ROHD from guest speakers
+	- Discussion on what other people are doing in the industry
+	- Comparisons of languages and approaches, intersection of usability and functionality, trade-offs in that space
+	- Q&A
+	- Usage of ROHD, how to design things with ROHD, walk through an existing design
+		- Counter is simple, tree is complicated
+	- How to make ROHD a pleasure to design with
+		- Chisel comes with many examples, but the language doesn't feel nice
+	- Tutorials
+		- Not just walk through in meeting, but something generated which could be used outside of the meeting
+	
