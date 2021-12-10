@@ -14,7 +14,7 @@ Phone Conference ID: 617 784 485#
 
 ## Meeting Agendas & Minutes
 
-### December 15, 2021 @ 8AM Pacific Time
+### January 5, 2022 @ 8AM Pacific Time
 - Agenda TBD
 
 ### December 8, 2021 @ 8AM Pacific Time
