@@ -15,7 +15,12 @@ Phone Conference ID: 617 784 485#
 ## Meeting Agendas & Minutes
 
 ### January 5, 2022 @ 8AM Pacific Time
-- Agenda TBD
+- Updates, Opens, and Questions
+- FSM Abstraction
+	- Review ways that FSMs are implemented in other libraries (e.g. https://github.com/StoneCypher/jssm) and discuss what a good hardware FSM abstraction would look like.
+- Examples and tutorials
+	- What types of examples and tutorials would be most valuable for those getting started with ROHD?
+	- Review examples from other options like Chisel and cocotb.
 
 ### December 8, 2021 @ 8AM Pacific Time
 - Kickoff meeting!
