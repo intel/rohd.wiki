@@ -14,11 +14,29 @@ Phone Conference ID: 617 784 485#
 
 ## Meeting Agendas & Minutes
 
+### January 26, 2022 @ 8AM Pacific Time
+- Agenda TBD
+- Potential topics:
+	- Update on FSM abstraction
+	- Examples and tutorials
+		- What types of examples and tutorials would be most valuable for those getting started with ROHD?
+		- Review examples from other options like Chisel and cocotb.
+
 ### January 5, 2022 @ 8AM Pacific Time
 - Updates, Opens, and Questions
 - FSM Abstraction
 	- Review ways that FSMs are implemented in other libraries (e.g. https://github.com/StoneCypher/jssm) and discuss what a good hardware FSM abstraction would look like.
-- Examples and tutorials
+	- Possible features to include in an FSM for ROHD
+		- Automatic diagram generation
+			- PlantUML is a good potential option
+		- Define paths through a state machine in a single line where the total FSM is the union of all paths, rather than specifying each individual transition and state
+	- Sparsity of state machine impacts whether a table or line-by-line approach is better
+		- Maybe multiple interfaces for the same backend is the right solution
+	- Initially, focus on synchronous state machines, with clock provided to the FSM
+	- Definition of states and actions
+		- Parameterize so that enums can be used to declare states up front
+	- Experimented with what a ROHD API could look like [here](2022_01_05/fsm_experiments.dart)
+- Examples and tutorials (did not have time to discuss)
 	- What types of examples and tutorials would be most valuable for those getting started with ROHD?
 	- Review examples from other options like Chisel and cocotb.
 
