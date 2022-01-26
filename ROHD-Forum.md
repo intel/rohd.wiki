@@ -14,13 +14,15 @@ Phone Conference ID: 617 784 485#
 
 ## Meeting Agendas & Minutes
 
+### Future agenda topics
+- Update on FSM abstraction
+
 ### January 26, 2022 @ 8AM Pacific Time
-- Agenda TBD
-- Potential topics:
-	- Update on FSM abstraction
-	- Examples and tutorials
-		- What types of examples and tutorials would be most valuable for those getting started with ROHD?
-		- Review examples from other options like Chisel and cocotb.
+- Updates, Opens, and Questions
+- Random Constraint Solver: discussion and demo
+- Examples and tutorials
+	- What types of examples and tutorials would be most valuable for those getting started with ROHD?
+	- Review examples from other options like Chisel and cocotb.
 
 ### January 5, 2022 @ 8AM Pacific Time
 - Updates, Opens, and Questions
