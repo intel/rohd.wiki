@@ -16,13 +16,25 @@ Phone Conference ID: 617 784 485#
 
 ### Future agenda topics
 - Update on FSM abstraction
+- Examples and tutorials
+	- What types of examples and tutorials would be most valuable for those getting started with ROHD?
+	- Review examples from other options like Chisel and cocotb.
+
+### February 16, 2022 @ 8AM Pacific Time
+- Agenda TBD
 
 ### January 26, 2022 @ 8AM Pacific Time
 - Updates, Opens, and Questions
 - Random Constraint Solver: discussion and demo
-- Examples and tutorials
-	- What types of examples and tutorials would be most valuable for those getting started with ROHD?
-	- Review examples from other options like Chisel and cocotb.
+	- Dart package that wraps Microsoft's Z3 SAT solving libraries
+	- Useful for ROHD and ROHD-VF, but can be used without them
+	- Uses the QuickSampler algorithm to randomize, minimizing number of calls to Z3
+	- Supports signed and unsigned numbers
+	- Future idea: solve by decomposition, splitting apart sets of variables that are unrelated
+	- Could create a dart CLI to give easy access to quicksampler to other applications outside of Dart
+	- Investigate direct access between Dart and C++ layer rather than through subprocess calls
+	- Plan to open source soon, once testing and documentation are ready
+
 
 ### January 5, 2022 @ 8AM Pacific Time
 - Updates, Opens, and Questions
