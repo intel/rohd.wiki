@@ -21,7 +21,12 @@ Phone Conference ID: 617 784 485#
 	- Review examples from other options like Chisel and cocotb.
 
 ### February 16, 2022 @ 8AM Pacific Time
-- Agenda TBD
+- Updates, Opens, and Questions
+- Containers with ROHD
+- Cosimulation update
+- Examples and tutorials
+	- What types of examples and tutorials would be most valuable for those getting started with ROHD?
+	- Review examples from other options like Chisel and cocotb.
 
 ### January 26, 2022 @ 8AM Pacific Time
 - Updates, Opens, and Questions
