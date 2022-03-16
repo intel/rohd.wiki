@@ -17,8 +17,13 @@ Phone Conference ID: 617 784 485#
 ### Future agenda topics
 - Update on FSM abstraction
 
-### March 16, 2022 @ 8AM Pacific Time
+### April 13, 2022 @ 8AM Pacific Time
 - Agenda TBD
+
+### March 16, 2022 @ 8AM Pacific Time
+- Discussions on on CIRCT and ROHD
+- Discussions on debug hints in generated code
+- Discussions on external open source adoption of ROHD
 
 ### February 16, 2022 @ 8AM Pacific Time
 - Updates, Opens, and Questions
