@@ -18,7 +18,23 @@ Phone Conference ID: 617 784 485#
 - Update on FSM abstraction
 
 ### April 13, 2022 @ 8AM Pacific Time
-- Agenda TBD
+- `LogicValue` behavior update
+	- `LogicValues` and `LogicValue` have been merged into one `LogicValue`
+- Open Issues & Features
+	- 39 issues currently open, spanning bugs and enhancements
+		- https://github.com/intel/rohd/issues
+	- All TODO's converted to issues
+	- Major features not listed
+- Publicity and marketing for ROHD
+	- Conferences
+		- ICCAD
+	- Universities
+		- Find people with University contacts
+		- Universities we are partnered with
+	- SEO to show up in Google search results
+	- Answers on question websites (StackOverflow, Quora)
+	- AMA Session on Reddit (some area covering simulators, HDLs, etc.)
+- Update on FSM abstraction
 
 ### March 16, 2022 @ 8AM Pacific Time
 - Discussions on on CIRCT and ROHD
