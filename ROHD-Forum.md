@@ -16,8 +16,9 @@ Phone Conference ID: 617 784 485#
 
 ### Future agenda topics
 - Update on FSM abstraction
+- Discussion on v0.3.0 updates
 
-### May 11, 2022 @ 8AM Pacific Time
+### May 25, 2022 @ 8AM Pacific Time
 - Agenda TBD
 
 ### April 13, 2022 @ 8AM Pacific Time
