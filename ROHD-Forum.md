@@ -16,10 +16,12 @@ Phone Conference ID: 617 784 485#
 
 ### Future agenda topics
 - Update on FSM abstraction
-- Discussion on v0.3.0 updates
 
 ### May 25, 2022 @ 8AM Pacific Time
-- Agenda TBD
+- Opens
+- Discussion on v0.3.0 updates
+- Update on CIRCT integration with ROHD
+- Discussion on HLS integration with ROHD
 
 ### April 13, 2022 @ 8AM Pacific Time
 - `LogicValue` behavior update
