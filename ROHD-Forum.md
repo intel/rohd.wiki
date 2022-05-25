@@ -16,12 +16,21 @@ Phone Conference ID: 617 784 485#
 
 ### Future agenda topics
 - Update on FSM abstraction
-
-### May 25, 2022 @ 8AM Pacific Time
-- Opens
 - Discussion on v0.3.0 updates
 - Update on CIRCT integration with ROHD
 - Discussion on HLS integration with ROHD
+
+### June 22, 2022 @ 8AM Pacific Time
+- Agenda TBD
+
+### May 25, 2022 @ 8AM Pacific Time
+- Opens
+	- ROHD feature suggestions
+		- Easier way to add a special SystemVerilog macro? Controllable and flexible for uniquification.
+		- A mechanism to inject a header into generated files.
+			- Some tools at companies require certain headers to be added to source code files.
+			- A way to add/encourage documentation addition in the generated header.
+	- Review of ROHD architecture, functionality, and usage best practices
 
 ### April 13, 2022 @ 8AM Pacific Time
 - `LogicValue` behavior update
