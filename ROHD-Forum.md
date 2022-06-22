@@ -19,9 +19,17 @@ Phone Conference ID: 617 784 485#
 - Discussion on v0.3.0 updates
 - Update on CIRCT integration with ROHD
 - Discussion on HLS integration with ROHD
+- SystemVerilog ROHD wrapper generator
+
+### July 27, 2022 @ 8AM Pacific Time
+- Agenda TBD
 
 ### June 22, 2022 @ 8AM Pacific Time
-- Agenda TBD
+- ROHD Tutorials
+	- There's interest in providing more tutorials for ROHD, including video tutorials
+	- Probably just a webcam for initial tutorials
+- Comment generation
+	- There's interest in better control of comment generation in the output SystemVerilog
 
 ### May 25, 2022 @ 8AM Pacific Time
 - Opens
