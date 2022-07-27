@@ -15,14 +15,26 @@ Phone Conference ID: 617 784 485#
 ## Meeting Agendas & Minutes
 
 ### Future agenda topics
-- Update on FSM abstraction
-- Discussion on v0.3.0 updates
 - Update on CIRCT integration with ROHD
 - Discussion on HLS integration with ROHD
-- SystemVerilog ROHD wrapper generator
+
+### August 31, 2022 @ 8AM Pacific Time
+- Agenda TBD
 
 ### July 27, 2022 @ 8AM Pacific Time
-- Agenda TBD
+- Discord server for ROHD
+	- Created for the entire public ROHD community
+	- https://discord.com/channels/1001179329411166267/1001179329411166270
+- SystemVerilog ROHD wrapper generator
+	- Starting out as an experiment to wrap entire SV component libraries, but eventually aim to make a generic tool for generating `ExternalSystemVerilog` ROHD wrappers for SV modules.
+- Discussion on v0.3.0 updates
+	- Walked through changelog for 0.3.0: https://github.com/intel/rohd/blob/main/CHANGELOG.md
+- Update on FSM abstraction
+	- Did some live modifications to the traffic light example, experimenting with ways to make it better.
+- Discussion on encoding, enums, named constants, and generated SV
+	- Add a one-hot and gray code encoding utility
+	- How to export enumerations as constant names instead of constants (use localparam instead of enum)
+	- Filed an issue based on discussion: https://github.com/intel/rohd/issues/139
 
 ### June 22, 2022 @ 8AM Pacific Time
 - ROHD Tutorials
