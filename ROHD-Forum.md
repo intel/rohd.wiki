@@ -17,9 +17,28 @@ Phone Conference ID: 617 784 485#
 ### Future agenda topics
 - Update on CIRCT integration with ROHD
 - Discussion on HLS integration with ROHD
+- Growing contribution
+- Producing video tutorials
+
+### October 5, 2022 @ 8AM Pacific Time
+- Agenda TBD
 
 ### August 31, 2022 @ 8AM Pacific Time
-- Agenda TBD
+- New performance bug fix
+	- Discussed this PR: https://github.com/intel/rohd/pull/156
+- Benchmarking
+	- 2 parts
+		- Microbenchmarking
+			- Isolate one small feature of the language, identify how long that takes
+			- Enumerate that each individual functionality works quickly, make unit tests, etc.
+			- Usually helps more for regressions
+		- Medium-sized programs
+			- Do something non-trivial
+			- There's an attempt to benchmark programs against each other, runs ~40 programs in different languages and compares against each other - has shown to be helpful for identifying tradeoffs and benefits of optimizations
+				- Maybe this? https://benchmarksgame-team.pages.debian.net/benchmarksgame/index.html
+			- It may be hard to find/create these
+	- Benchmarking usually has some noise and performance fixes have some tradeoffs
+	- Should measure mixed simple programs rather than microbenchmarks for improving performance
 
 ### July 27, 2022 @ 8AM Pacific Time
 - Discord server for ROHD
