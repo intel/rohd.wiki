@@ -20,8 +20,21 @@ Phone Conference ID: 617 784 485#
 - Growing contribution
 - Producing video tutorials
 
-### October 5, 2022 @ 8AM Pacific Time
+### November 9, 2022 @ 8AM Pacific Time
 - Agenda TBD
+
+### October 5, 2022 @ 8AM Pacific Time
+- Structs and multi-dimensional arrays
+	- Arrays helpful for integration and backend work
+	- People dont usually use structs at interfaces in the industry
+	- Arrays are pretty simple to implement in ROHD, but structs are a little more complex because they need to be generated in output as well.
+	- Probably worth implementing at least arrays.
+- Parameterized interfaces
+	- Parameterizing just the interface, and just for signal width, with no expressions, is not too hard.
+	- Passing parameters through logic, or doing parameter expressions, or safely checking for parameter expression equality, or conditional/controlled generation of logic using parameters can be very tricky to implement and convert to SystemVerilog.
+		- Also, can add limitations on usage of parameters based on SystemVerilog limitations, which philosophically goes a bit against other things ROHD enables.
+	- Parameters are most useful to people delivery top-level SystemVerilog to others, rather than for original design or internal usage.
+	- Maybe not worth implementing parameters in the short term.
 
 ### August 31, 2022 @ 8AM Pacific Time
 - New performance bug fix
