@@ -20,8 +20,18 @@ Phone Conference ID: 617 784 485#
 - Growing contribution
 - Producing video tutorials
 
-### November 9, 2022 @ 8AM Pacific Time
+### December 7, 2022 @ 8AM Pacific Time
 - Agenda TBD
+
+### November 9, 2022 @ 8AM Pacific Time
+- Clock dividers
+	- Discussed this issue: https://github.com/intel/rohd/issues/191
+	- Potential solution: use topological sort to determine order that `Sequential`s execute.
+- Stack overflow
+	- Discussed this issue: https://github.com/intel/rohd/issues/194
+	- Discussed multiple ways to either mitigate or entirely resolve.
+	- First good step is reducing the stack requirements for signal propagation, which doesn't fix the issue entirely but makes it harder to fix and also improves simulation performance.
+	- Full solution would need to avoid recursive calls, at least after some threshold.
 
 ### October 5, 2022 @ 8AM Pacific Time
 - Structs and multi-dimensional arrays
