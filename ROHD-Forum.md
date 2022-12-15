@@ -20,8 +20,11 @@ Phone Conference ID: 617 784 485#
 - Growing contribution
 - Producing video tutorials
 
-### December 7, 2022 @ 8AM Pacific Time
+### January 11, 2023 @ 8AM Pacific Time
 - Agenda TBD
+
+### December 7, 2022 @ 8AM Pacific Time
+- Discussed some implementation updates and strategies on some attendees' ROHD projects
 
 ### November 9, 2022 @ 8AM Pacific Time
 - Clock dividers
