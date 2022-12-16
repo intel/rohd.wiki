@@ -5,3 +5,64 @@ Please keep in mind the [Code of Conduct](https://github.com/intel/rohd/blob/mai
 
 ## Adding a New Tutorial
 Click "New Page" on the top right in the "Wiki" section to add a new page and put your tutorial in there.  As the number grows, we'll use a custom sidebar to organize and sort the tutorials.
+
+## Planned Tutorials
+
+Below is a list of planned tutorials to be developed that is a work in progress.
+
+
+- Introduction
+  	- What is ROHD?
+  	- Information about Dart
+		- Object oriented programming
+- Setup
+	- 2 options:
+		- Use the GitHub workspace
+		- Set up on your own system
+	- Where the tutorials are located in ROHD repo
+- Basic logic
+	- First gate (simple & inside a main function)
+	- Non-synthesizable signal deposition (put)
+	- Explaining Logic and LogicValue
+	- Adding widths to Logics
+	- More operations (math, shift, unary, etc.)
+	- Constants
+	- Ranges and swizzling
+- Unit testing
+	- Simple unit test of existing logic
+	- Link to test package from Dart
+- Basic generation
+	- Conditional generation and flow control
+	- Using functions to contruct hardware
+	- Using classes to construct hardware
+- Basics of modules
+	- Explanation of purpose of modules (introduce formal hierarchy)
+	- First module (one input, one output, simple logic)
+	- Converting to SystemVerilog
+	- Composing modules within other modules
+- Combinational Logic
+	- Explanation of Conditionals
+	- Example of Combinational
+	- Conditional assignments
+	- If/Else, Case/CaseZ, etc.
+- Sequential Logic
+	- Example of Sequential
+- Simulator
+	- Explanation of role of Simulator
+	- Registering arbitrary events
+	- Starting and running the simulator
+	- Clock generator
+	- Run a sequential logic module in the simulator
+	- Non-synthesizable signal deposition (inject vs. put)
+	- WaveDumper, and view waves
+- Interfaces
+- Abstractions
+	- Pipelines
+	- Finite state machines
+- External SystemVerilog Modules
+- More functionality
+	- Using and depending on other packages
+	- Contributing to ROHD
+	- Building your own package
+- ROHD-VF
+- ROHD Cosim
