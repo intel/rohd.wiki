@@ -20,7 +20,7 @@ Below is a list of planned tutorials to be developed that is a work in progress.
 		- Use the GitHub workspace
 		- Set up on your own system
 	- Where the tutorials are located in ROHD repo
-- Basic logic
+- Basic logic: Generate a two-input AND gate
 	- First gate (simple & inside a main function)
 	- Non-synthesizable signal deposition (put)
 	- Explaining Logic and LogicValue
@@ -28,13 +28,16 @@ Below is a list of planned tutorials to be developed that is a work in progress.
 	- More operations (math, shift, unary, etc.)
 	- Constants
 	- Ranges and swizzling
-- Unit testing
+- Unit testing: Full-Adder Tutorial with TDD
 	- Simple unit test of existing logic
 	- Link to test package from Dart
-- Basic generation
+- Basic generation: Put adder in a loop (N-Bits Adder)
 	- Conditional generation and flow control
-	- Using functions to contruct hardware
+	- Using functions to construct hardware
 	- Using classes to construct hardware
+
+Make a function on one bit full-adder and make a for loop that loop through this adder to make N-bit full adder.
+
 - Basics of modules
 	- Explanation of purpose of modules (introduce formal hierarchy)
 	- First module (one input, one output, simple logic)
