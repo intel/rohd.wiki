@@ -24,7 +24,7 @@ void main() {
 
 ### Step 2: Create a failing test (Red Hat)
 
-In TDD, we start by creatign a failing test where its also known as red hat. In our full-adder program, we will create a simple fail test case which say that `SUM` of the full adder will yield:
+In TDD, we start by creating a failing test where it's also known as red hat. In our full-adder program, we will create a simple failure test case which say that `SUM` of the full adder will yield:
 
 | A           | B           |      C        |   SUM     |
 | :---        |    :----:   |          ---: |   ---:    |
@@ -231,4 +231,4 @@ void main() {
 
 ## Link to test package from Dart
 
-To learn more trick on unit test on ROHD, you can refer to the [https://pub.dev/packages/test](https://pub.dev/packages/test)
+To learn more trick on unit test in ROHD, you can refer to the [https://pub.dev/packages/test](https://pub.dev/packages/test)
