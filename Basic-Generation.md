@@ -1,49 +1,75 @@
 ```dart
 import 'package:rohd/rohd.dart';
 
-FullAdderResult fullAdder(Logic a, Logic b, Logic carryIn) {
-  final and1 = carryIn & (a ^ b);
-  final and2 = b & a;
-
-  final res = FullAdderResult();
-  res.sum <= (a ^ b) ^ carryIn;
-  res.cOut <= and1 | and2;
-
-  return res;
-}
-
 class FullAdderResult {
   final sum = Logic(name: 'sum');
   final cOut = Logic(name: 'c_out');
 }
 
-Logic nBitAdder(Logic a, Logic b) {
-  assert(a.width == b.width, 'a and b should have same width.');
+class FullAdder extends Module {
+  final fullAdderresult = FullAdderResult();
 
-  final n = a.width;
-  Logic carry = Const(0);
-  final sum = <Logic>[];
+  // Constructor
+  FullAdder({
+    required Logic a,
+    required Logic b,
+    required Logic carryIn,
+    super.name = 'full_adder',
+  }) {
+    a = addInput('a', a, width: a.width);
+    b = addInput('b', b, width: b.width);
+    carryIn = addInput('carry_in', carryIn, width: carryIn.width);
 
-  for (var i = 0; i < n; i++) {
-    final res = fullAdder(a[i], b[i], carry);
-    carry = res.cOut;
-    sum.add(res.sum);
+    final carryOut = addOutput('carry_out');
+    final sum = addOutput('sum');
+
+    final and1 = carryIn & (a ^ b);
+    final and2 = b & a;
+
+    sum <= (a ^ b) ^ carryIn;
+    carryOut <= and1 | and2;
+
+    fullAdderresult.sum <= output('sum');
+    fullAdderresult.cOut <= output('carry_out');
   }
 
-  sum.add(carry);
-
-  return sum.rswizzle();
+  FullAdderResult get fullAdderRes => fullAdderresult;
 }
 
-void main() {
+class NBitAdder extends Module {
+  // Add Input and output port
+  final sum = <Logic>[];
+  Logic carry = Const(0);
+  Logic a;
+  Logic b;
+
+  NBitAdder(this.a, this.b) {
+    final n = a.width;
+    FullAdder? res;
+
+    assert(a.width == b.width, 'a and b should have same width.');
+
+    for (var i = 0; i < n; i++) {
+      res = FullAdder(a: a[i], b: b[i], carryIn: carry);
+
+      carry = res.fullAdderRes.cOut;
+      sum.add(res.fullAdderRes.sum);
+    }
+
+    sum.add(carry);
+  }
+
+  LogicValue get sumRes => sum.rswizzle().value;
+}
+
+void main() async {
   final a = Logic(name: 'a', width: 8);
   final b = Logic(name: 'b', width: 8);
+  final nbitAdder = NBitAdder(a, b);
 
-  final sum = nBitAdder(a, b);
+  a.put(15);
+  b.put(5);
 
-  a.put(5);
-  b.put(6);
-
-  print(sum.value.toInt());
+  print(nbitAdder.sumRes.toInt());
 }
 ```
