@@ -1,3 +1,4 @@
+```dart
 import 'package:rohd/rohd.dart';
 
 class FullAdderResult {
@@ -85,3 +86,4 @@ void main() async {
 
   print(nbitAdder.sumRes.toInt());
 }
+```
