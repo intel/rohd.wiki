@@ -11,16 +11,16 @@ Click "New Page" on the top right in the "Wiki" section to add a new page and pu
 Below is a list of planned tutorials to be developed that is a work in progress.
 
 
-- Introduction
+1. Introduction
   	- What is ROHD?
   	- Information about Dart
 		- Object oriented programming
-- Setup
+2. Setup
 	- 2 options:
 		- Use the GitHub workspace
 		- Set up on your own system
 	- Where the tutorials are located in ROHD repo
-- Basic logic: Generate a two-input AND gate
+3. Basic logic: Generate a two-input AND gate
 	- First gate (simple & inside a main function)
 	- Non-synthesizable signal deposition (put)
 	- Explaining Logic and LogicValue
@@ -28,30 +28,30 @@ Below is a list of planned tutorials to be developed that is a work in progress.
 	- More operations (math, shift, unary, etc.)
 	- Constants
 	- Ranges and swizzling
-- Unit testing: Full-Adder Tutorial with TDD
+4. Unit testing: Full-Adder Tutorial with TDD
 	- Simple unit test of existing logic
 	- Link to test package from Dart
-- Basic generation: Put adder in a loop (N-Bits Adder)
+5. Basic generation: Put adder in a loop (N-Bits Adder)
 	- Conditional generation and flow control
 	- Using functions to construct hardware
 	- Using classes to construct hardware
 
 Make a function on one bit full-adder and make a for loop that loop through this adder to make N-bit full adder.
 
-- Basics of modules: Full Adder in Module
+6. Basics of modules: Full Adder in Module
 	- Explanation of purpose of modules (introduce formal hierarchy)
 	- First module (one input, one output, simple logic)
 	- Converting to SystemVerilog
 	- Composing modules within other modules
         - Port
-- Combinational Logic: Simple Assignments, Full Adder but with Combinational Blocks, Add stuff together when something is equal
+7. Combinational Logic: Simple Assignments, Full Adder but with Combinational Blocks, Add stuff together when something is equal
 	- Explanation of Conditionals
 	- Example of Combinational
 	- Conditional assignments
 	- If/Else, Case/CaseZ, etc.
-- Sequential Logic
+8. Sequential Logic
 	- Example of Sequential
-- Simulator
+9. Simulator
 	- Explanation of role of Simulator
 	- Registering arbitrary events
 	- Starting and running the simulator
@@ -59,14 +59,14 @@ Make a function on one bit full-adder and make a for loop that loop through this
 	- Run a sequential logic module in the simulator
 	- Non-synthesizable signal deposition (inject vs. put)
 	- WaveDumper, and view waves
-- Interfaces
-- Abstractions
+10. Interfaces
+11. Abstractions
 	- Pipelines
 	- Finite state machines
-- External SystemVerilog Modules
-- More functionality
+12. External SystemVerilog Modules
+13. More functionality
 	- Using and depending on other packages
 	- Contributing to ROHD
 	- Building your own package
-- ROHD-VF
-- ROHD Cosim
+14. ROHD-VF
+15. ROHD Cosim
