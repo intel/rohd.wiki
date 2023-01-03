@@ -35,9 +35,7 @@ Below is a list of planned tutorials to be developed that is a work in progress.
 	- Conditional generation and flow control
 	- Using functions to construct hardware
 	- Using classes to construct hardware
-
-Make a function on one bit full-adder and make a for loop that loop through this adder to make N-bit full adder.
-
+        - Make a function on one bit full-adder and make a for loop that loop through this adder to make N-bit full adder.
 6. Basics of modules: Full Adder in Module
 	- Explanation of purpose of modules (introduce formal hierarchy)
 	- First module (one input, one output, simple logic)
