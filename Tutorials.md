@@ -47,7 +47,7 @@ Below is a list of planned tutorials to be developed that is a work in progress.
 	- Example of Combinational
 	- Conditional assignments
 	- If/Else, Case/CaseZ, etc.
-8. Sequential Logic
+8. Sequential Logic: lfsr circuit diagram, shift register
 	- Example of Sequential
 9. Simulator
 	- Explanation of role of Simulator
