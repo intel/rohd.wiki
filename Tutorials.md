@@ -49,7 +49,7 @@ Below is a list of planned tutorials to be developed that is a work in progress.
 	- If/Else, Case/CaseZ, etc.
 8. Sequential Logic: lfsr circuit diagram, shift register
 	- Example of Sequential
-9. Simulator
+9. Simulator (Merged with tutorial 8)
 	- Explanation of role of Simulator
 	- Registering arbitrary events
 	- Starting and running the simulator
@@ -57,7 +57,7 @@ Below is a list of planned tutorials to be developed that is a work in progress.
 	- Run a sequential logic module in the simulator
 	- Non-synthesizable signal deposition (inject vs. put)
 	- WaveDumper, and view waves
-10. Interfaces
+10. Interfaces (https://en.wikipedia.org/wiki/Serial_Peripheral_Interface)
 11. Abstractions
 	- Pipelines
 	- Finite state machines
