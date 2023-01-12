@@ -59,7 +59,10 @@ Below is a list of planned tutorials to be developed that is a work in progress.
 	- WaveDumper, and view waves
 10. Interfaces (https://en.wikipedia.org/wiki/Serial_Peripheral_Interface)
 11. Abstractions
-	- Pipelines
+	- Pipelines: Normally Delayed exists in between a big circuit, abstractions split the logic across multiple cycles and let us decide what logic do you want it to occur in each of the cycle. 
+
+ReadyValidPipeline(RVPipeline): Try to createt the pipeline
+
 	- Finite state machines
 12. External SystemVerilog Modules
 13. More functionality
