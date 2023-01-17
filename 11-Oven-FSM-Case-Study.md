@@ -111,3 +111,127 @@ It's also important to take into account the reset behavior of the counter and t
 In addition, it's good to think about the future scalability of the design, because if the clock frequency is changed in the future, this may affect the counter's performance and it should be re-evaluated.
 
 In summary, it's a good practice to use the same clock for the FSM and internal counter, but it's important to consider the clock frequency, reset behavior and scalability of the design when doing so.
+
+# ROHD Implementation
+```dart
+import 'package:rohd/rohd.dart';
+
+import 'counter.dart';
+
+enum OvenStates { standby, cooking, paused, completed }
+
+class Button extends Const {
+  Button._(int super.value) : super(width: 2);
+  Button.start() : this._(bin('00'));
+  Button.pause() : this._(bin('01'));
+  Button.resume() : this._(bin('10'));
+}
+
+class LEDLight extends Const {
+  LEDLight._(int super.value) : super(width: 2);
+  LEDLight.yellow() : this._(bin('00'));
+  LEDLight.blue() : this._(bin('01'));
+  LEDLight.red() : this._(bin('10'));
+  LEDLight.green() : this._(bin('11'));
+}
+
+class OvenModule extends Module {
+  OvenModule(Logic button, Logic reset) : super(name: 'OvenModule') {
+    // input to FSM
+    button = addInput('button', button, width: button.width);
+
+    // output to FSM
+    final led = addOutput('led', width: button.width);
+
+    // add clock & reset
+    final clk = SimpleClockGenerator(10).clk;
+    reset = addInput('reset', reset);
+
+    // add time elapsed Counter
+    var counterReset = Logic(name: 'counter_reset');
+    var en = Logic(name: 'counter_en');
+    final counter = Counter(en, counterReset, clk, name: 'counter_module');
+
+    final states = [
+      // Standby State
+      State<OvenStates>(OvenStates.standby, events: {
+        button.eq(Button.start()): OvenStates.cooking,
+      }, actions: [
+        led < LEDLight.blue().value,
+        counterReset < 1,
+        en < 0,
+      ]),
+
+      // Cooking State (Need to count here)
+      State<OvenStates>(OvenStates.cooking, events: {
+        button.eq(Button.pause()): OvenStates.paused,
+        counter.val.eq(4): OvenStates.completed
+      }, actions: [
+        led < LEDLight.yellow().value,
+        en < 1,
+        counterReset < 0,
+      ]),
+
+      // Pause State
+      State<OvenStates>(OvenStates.paused, events: {
+        button.eq(Button.resume()): OvenStates.cooking
+      }, actions: [
+        led < LEDLight.red().value,
+        counterReset < 0,
+        en < 0,
+      ]),
+
+      // Completed State
+      State<OvenStates>(OvenStates.completed, events: {
+        button.eq(Button.start()): OvenStates.cooking
+      }, actions: [
+        led < LEDLight.green().value,
+        counterReset < 1,
+        en < 0,
+      ])
+    ];
+
+    StateMachine<OvenStates>(clk, reset, OvenStates.standby, states);
+  }
+}
+
+void main() async {
+  final button = Logic(name: 'button', width: 2);
+  final reset = Logic(name: 'reset');
+
+  // Create a counter Module
+  final oven = OvenModule(button, reset);
+
+  // build
+  await oven.build();
+
+  print(oven.generateSynth());
+
+  reset.inject(1);
+
+  Simulator.registerAction(25, () => reset.put(0));
+  Simulator.registerAction(25, () {
+    button.put(bin('00'));
+  });
+
+  // Pause at 55 seconds of clock
+  Simulator.registerAction(50, () {
+    button.put(bin('01'));
+  });
+
+  // Resume at 60 seconds of clock
+  Simulator.registerAction(70, () {
+    button.put(bin('10'));
+  });
+
+  WaveDumper(oven, outputPath: 'tutorials/08_fsm/oven.vcd');
+
+  Simulator.registerAction(120, () {
+    print('Simulation End');
+  });
+
+  Simulator.setMaxSimTime(120);
+
+  await Simulator.run();
+}
+```
