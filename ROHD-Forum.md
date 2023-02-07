@@ -20,8 +20,13 @@ Phone Conference ID: 617 784 485#
 - Growing contribution
 - Producing video tutorials
 
+### February 8, 2023 @ 8AM Pacific Time
+- Agenda
+	- ROHD Cosim - a package for cosimulation between the ROHD simulator and SystemVerilog simulators.
+	- Opens
+
 ### January 11, 2023 @ 8AM Pacific Time
-- Agenda TBD
+- Discussed some long-term strategy of the ROHD ecosystem
 
 ### December 7, 2022 @ 8AM Pacific Time
 - Discussed some implementation updates and strategies on some attendees' ROHD projects
