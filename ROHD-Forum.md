@@ -19,11 +19,16 @@ Phone Conference ID: 617 784 485#
 - Discussion on HLS integration with ROHD
 - Growing contribution
 - Producing video tutorials
+- [ROHD Cosim](https://github.com/intel/rohd-cosim) - a package for cosimulation between the ROHD simulator and SystemVerilog simulators.
+- The new ROHD website
+- GitHub Codespace setup for ROHD
+- ROHD tutorials
+
+### March 8, 2023 @ 8AM Pacific Time
+- Agenda TBD
 
 ### February 8, 2023 @ 8AM Pacific Time
-- Agenda
-	- ROHD Cosim - a package for cosimulation between the ROHD simulator and SystemVerilog simulators.
-	- Opens
+- Low attendance due to conflicts
 
 ### January 11, 2023 @ 8AM Pacific Time
 - Discussed some long-term strategy of the ROHD ecosystem
