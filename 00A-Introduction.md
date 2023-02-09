@@ -1,18 +1,18 @@
 # Rapid Open Hardware Development (ROHD)
 
-Rapid Open Hardware Development Framework (ROHD) is a generator framework for describing and verifying hardware in the Dart programming language. ROHD enables you to build and traverse a graph of connectivity between module objects using unrestricted software.
+The Rapid Open Hardware Development Framework (ROHD) is a generator framework for describing and verifying hardware using the Dart programming language. It allows for the construction and traversal of a connectivity graph between module objects using unrestricted software.
 
-ROHD is an ambitious project that aims to replace system Verilog as the industry-standard choice for front-end hardware development. Basically, ROHD try to solved or view hardware problems like what chisel provides. In our case, we will be using dart language as our programming language of choices versus scala due to several reasons.
+ROHD is a bold project with the goal of becoming the industry-standard choice for front-end hardware development, replacing System Verilog. It aims to address hardware problems in a similar way to Chisel, using Dart as its programming language of choice instead of Scala for several reasons.
 
-1. Dart is popular as a front-end framework, a solid example is flutter. A framework that is use to build both IOS and android app. The adaptation of flutter is popular among programmer and started to gain its spot against react-native. We view that this is an opportunity to develop our front-end generator RTL framework via the success of flutter.
+1. Dart's popularity as a front-end framework, demonstrated by the success of Flutter, a framework for building IOS and Android apps, presents an opportunity for ROHD to leverage its success in the front-end generator RTL framework.
 
-2. Dart also provides asynchronous capabilities without requiring multithreading, which make it really easy to model and interact with hardware.
+2. Dart offers asynchronous capabilities without the need for multithreading, making it easy to model and interact with hardware.
 
-3. Dart is initially build for front-end framework which have the capabilities of convertion to javascript. Therefore, it is really fast! Well, dart also comes with just-in-time compiler in a virtual machine and ahead-of-time compiler to convert to nativie binaries on many platforms (multi-platform support). Dart is a client-optimized language for fast apps on any platform
+3. Dart was designed for front-end frameworks and has the capability to convert to JavaScript, making it fast and efficient. It features both a just-in-time compiler in a virtual machine and an ahead-of-time compiler that can convert to native binaries on various platforms, providing multi-platform support.
 
-4. Dart also comes with type safe feature (linting), type inference and other countless plugins from IDE such as vscode to help with the development process.
+4. Dart is a type-safe language that comes with type inference, linting, and other helpful plugins for IDEs such as Visual Studio Code to aid in the development process.
 
-5. Dart is also easy to pick up and learn. If you have experience in language such as Java, C#, Javascript, then dart is really easy to learn and pick up. 
+5. Dart is easy to learn, especially for those with experience in languages such as Java, C#, or JavaScript. 
 
 ## Challenges in Hardware Industry
 
@@ -21,7 +21,7 @@ A lot of people is curious on why its necessary to overhaul so much legacy which
 Below, we will details and list the reason of why ROHD is so powerful as we view it as a standard.
 
 - **SystemVerilog is not good enough**
-When we talk about front-end hardware design or development, SystemVerilog(SV) is like first come into your mind. But, the things about SV is it is too limited for hardware description. Many people use tools for hardware generation and connectivity such as (XXXXXX) due to SystemVerilog's limitation.
+When we talk about front-end hardware design or development, SystemVerilog(SV) is like first come into your mind. But, the things about SV is it is too limited for hardware description. Many people use tools for hardware generation and connectivity due to SystemVerilog's limitation.
 
 - **SystemVerilog is a poort language for testbenches**
 Some would disagrre, but we believe that testbenches are software. Nobody writes any software in SystemVerilog unless there are a verification engineer, because it's not a great option for software development. We use SV testbench because its convenient to interact with hardware and related tooling in the same language and toolstack.
@@ -43,28 +43,16 @@ The software industry figured out a long time ago that collaborating on open-sou
 
 ## Feature of ROHD
 
-- A framework in in Dart language for describing and verifying 
-hardware
-    - Dart is a modern, fast language developed by Google
-- Build connectivity between module objects
-    - Generate with unrestricted software
-- ROHD modules map one-to-one
-    - Structurally similar, human readable SV
-    - Extensible generation (CIRCT, UPF, etc.)
-- Built-in fast simulator
-    - Includes waveform dumper
-    - Cosimulation with SV modules via VPI
-- Easy IP integration and interfaces
-    - Just depend on and then import IP to integrate it
-- Verification collateral simpler to develop and debug
-    - Testbenches in Dart with a UVM-like framework
-    - Interact with signals and events ituitively
-- Includes convenient abstractions
-    - Pipelining, FSMs and more
-- Use pub.dev package manager
-    - Share code without friction
-    - Automatically manage dependencies
-- Fast and simple build
-    - No complex build system or EDA vendoe tools
-- Develop code in modern IDE
-    - Powerful static analysis and debug features
+1. Scalability: The Dart programming language provides better scalability compared to system Verilog. It makes it easier to maintain and scale hardware designs as they become larger and more complex.
+
+2. Improved Productivity: The Dart language is easier to use, learn and has better readability compared to system Verilog. This makes hardware development faster, easier and more efficient.
+
+3. Enhanced Verification: The use of Dart as a programming language for hardware design allows for better and more efficient verification of hardware designs. This helps to reduce design and verification time and improve the overall quality of the hardware.
+
+4. Multi-platform Support: Dart was designed from the ground up to be multi-platform, meaning it can be used to develop hardware for a variety of platforms, including both software and hardware (Chipyard, Firesim, Rocketchip, and NVDLA).
+
+5. Better Debugging: Dart has better debugging tools compared to system Verilog, making it easier to identify and fix issues in hardware designs.
+
+6. Increased Reusability: Dart allows for the creation of reusable and modular hardware designs, making it easier to reuse components across multiple projects and speeding up the development process.
+
+7. Open-source Community: The Dart language has a strong open-source community, providing a wealth of resources and support to hardware developers. This helps to drive innovation and development in the field.
