@@ -60,14 +60,18 @@
   * Non-synthesizable signal deposition (inject vs. put)
   * WaveDumper, and view waves
   * Interfaces (https://en.wikipedia.org/wiki/Serial_Peripheral_Interface)
-  * Abstractions
+
+## Chapter 8: Abstractions
 ** Pipelines: Normally Delayed exists in between a big circuit, abstractions split the logic across multiple cycles and let us decide what logic do you want it to occur in each of the cycle.
 ReadyValidPipeline(RVPipeline): Try to createt the pipeline
-
 - Finite state machines
-External SystemVerilog Modules
+
+## Chapter 9: ROHD-COSIM External SystemVerilog Modules (Coming Soon!)
 More functionality
 Using and depending on other packages
+
+## Chapter 10: ROHD-VF (Coming Soon!)
+
 Contributing to ROHD
 Building your own package
 ROHD-VF (https://colorlesscube.com/uvm-guide-for-beginners/chapter-1-the-dut/)
