@@ -1,8 +1,18 @@
 # Rapid Open Hardware Development (ROHD)
 
-Rapid Open Hardware Development Framework (ROHD) is a generator framework for decribing and verifying hardware in the Dart programming language. ROHD enables you to build and traverse a graph of connectivity between module objects using unrestricted software.
+Rapid Open Hardware Development Framework (ROHD) is a generator framework for describing and verifying hardware in the Dart programming language. ROHD enables you to build and traverse a graph of connectivity between module objects using unrestricted software.
 
-ROHD is an ambitous project that aims to replace system verilog as the industry-standard choice for front-end hardware development.
+ROHD is an ambitious project that aims to replace system Verilog as the industry-standard choice for front-end hardware development. Basically, ROHD try to solved or view hardware problems like what chisel provides. In our case, we will be using dart language as our programming language of choices versus scala due to several reasons.
+
+1. Dart is popular as a front-end framework, a solid example is flutter. A framework that is use to build both IOS and android app. The adaptation of flutter is popular among programmer and started to gain its spot against react-native. We view that this is an opportunity to develop our front-end generator RTL framework via the success of flutter.
+
+2. Dart also provides asynchronous capabilities without requiring multithreading, which make it really easy to model and interact with hardware.
+
+3. Dart is initially build for front-end framework which have the capabilities of convertion to javascript. Therefore, it is really fast! Well, dart also comes with just-in-time compiler in a virtual machine and ahead-of-time compiler to convert to nativie binaries on many platforms (multi-platform support). Dart is a client-optimized language for fast apps on any platform
+
+4. Dart also comes with type safe feature (linting), type inference and other countless plugins from IDE such as vscode to help with the development process.
+
+5. Dart is also easy to pick up and learn. If you have experience in language such as Java, C#, Javascript, then dart is really easy to learn and pick up. 
 
 ## Challenges in Hardware Industry
 
