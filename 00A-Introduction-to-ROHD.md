@@ -16,29 +16,21 @@ ROHD is a bold project with the goal of becoming the industry-standard choice fo
 
 ## Challenges in Hardware Industry
 
-A lot of people is curious on why its necessary to overhaul so much legacy which has been proof effective for so long. 
+Many people are curious as to why it is necessary to overhaul legacy systems that have proven effective for so long. Below, we will detail and list the reasons why ROHD is viewed as a powerful and potential standard.
 
-Below, we will details and list the reason of why ROHD is so powerful as we view it as a standard.
+1. Limitations of SystemVerilog: SystemVerilog (SV) is widely used in front-end hardware design and development, but it has limitations in hardware description. Many designers resort to using additional tools for hardware generation and connectivity due to these limitations.
 
-- **SystemVerilog is not good enough**
-When we talk about front-end hardware design or development, SystemVerilog(SV) is like first come into your mind. But, the things about SV is it is too limited for hardware description. Many people use tools for hardware generation and connectivity due to SystemVerilog's limitation.
+2. Inefficiency for Testbench Development: While some may disagree, we believe that testbenches are software, and writing software in SystemVerilog is not ideal due to its inefficiency for software development. Although SV is convenient for verification engineers as it allows them to interact with hardware and related tools using the same language and toolstack.
 
-- **SystemVerilog is a poort language for testbenches**
-Some would disagrre, but we believe that testbenches are software. Nobody writes any software in SystemVerilog unless there are a verification engineer, because it's not a great option for software development. We use SV testbench because its convenient to interact with hardware and related tooling in the same language and toolstack.
+3. Difficulties in Integrating and Reusing Code: Integrating and reusing code can be extremely challenging and time-consuming, sometimes requiring weeks to months of effort to integrate the same IP.
 
-- **Integration and reuse of code are too difficult**
-Integration and reuse of code are way too difficult to the extend that project requires weeks to months to integrate the same IP.
+4. Slow Development Iteration: Hardware development is also plagued by slow iteration time, meaning that every time code is changed, it takes a long time to determine if the change is effective. Smaller IPs may take only a few minutes or hours per iteration, but large SoCs can take days.
 
-- **Slow Development Iteration Time**
-Hardware development also suffers from very slow iteration time. By iteration, this mean when code changed to finding out if the changed worked, which usually involves a build and simulation. Smaller IPs might need to wait only tens of minutes or hours per iteration, but large SoCs can take days to iterate.
+5. Insufficient Alternative Solutions: While there are alternative solutions such as Chisel and CoCoTB, they do not address all of the problems in hardware development. Some treat verification as a secondary consideration, despite the fact that verification often requires twice as much effort as design. Some solutions are academic in nature, but not suitable for production use. ROHD was developed as a solution that is ready for execution.
 
-- **Existing altenatives are insufficient**
-Well, you might think why not chisel or cocotb? Its already been there right? We created ROHD because none of the existing altenatives really address the entire set of problems. Some treat verification as second class, which is strange since we spend twice as much effort on verification as design. Some solutions are academic in nature, but not ready in production. Theres born ROHD as an execution ready solution.
+6. Lack of Open-Source Hardware Community: The open-source hardware community is virtually non-existent. There are a few open-source generators or cores available, but their quality can be inconsistent. Finding open-source verification components is also a challenge, and there are no open-source or free tool stacks that can run UVM testbenches. This leaves hardware engineers unfamiliar with open-source development.
 
-- **Open-Source hardware community is lacking**
-The open-source hardware community is nearly non-existent.  You may find some open-source generators or cores, but they have varying quality. It’s tough to find many open-source verification components, and there aren’t even any open-source or free tool stacks that can run UVM testbenches. This means hardware engineers are often unfamiliar with open-source development. 
-
-The software industry figured out a long time ago that collaborating on open-source projects, even with competitors, is a worthwhile investment. Hardware engineers spend too much time on the wrong work: struggling with bad tools and infrastructure. Teams should be focusing on their competitive advantages instead of bad tools.
+7. Need for Collaboration in the Hardware Industry: The software industry has long recognized the benefits of collaborating on open-source projects, even with competitors. Hardware engineers, on the other hand, often spend too much time on struggling with poor tools and infrastructure. Instead of focusing on their competitive advantages, they are bogged down by these issues. Investing in open-source projects can help alleviate these challenges and improve the overall efficiency of hardware development.
 
 
 ## Feature of ROHD
