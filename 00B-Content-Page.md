@@ -71,7 +71,7 @@
 
 ## Chapter 10: ROHD-VF (Coming Soon!)
 
-Contributing to ROHD
-Building your own package
-ROHD-VF (https://colorlesscube.com/uvm-guide-for-beginners/chapter-1-the-dut/)
-ROHD Cosim
+* Contributing to ROHD
+* Building your own package
+* ROHD-VF (https://colorlesscube.com/uvm-guide-for-beginners/chapter-1-the-dut/)
+* ROHD Cosim
