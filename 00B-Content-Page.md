@@ -49,7 +49,8 @@
   * Conditional assignments
   * If/Else, Case/CaseZ, etc.
 
-## Chapter 7: Sequential Logic: lfsr circuit diagram, shift register
+## Chapter 7: Sequential Logic: 
+  * Shift Register
   * Example of Sequential
   * Simulator (Merged with tutorial 8)
   * Explanation of role of Simulator
