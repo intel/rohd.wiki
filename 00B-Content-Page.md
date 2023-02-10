@@ -7,9 +7,8 @@
   * Object-Oriented programming (OOP)
 
 - Setup & Installation
-  * Set up on GitHub Codespaces
+  * Set up on GitHub CodeSpaces
   * Set up on your own system
-  * Where the tutorials are located in ROHD repo
 
 ## Chapter 2: Basic Gates
 - Basic logic
