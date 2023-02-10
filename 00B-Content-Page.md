@@ -4,7 +4,7 @@
 - Introduction to ROHD
   * What is ROHD?
   * Information about Dart
-  * Object oriented programming
+  * Object-Oriented programming (OOP)
 
 - Setup & Installation
   * Introduction to GitHub workspace
