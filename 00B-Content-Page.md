@@ -7,7 +7,7 @@
   * Object-Oriented programming (OOP)
 
 - Setup & Installation
-  * Set up on GitHub codespaces
+  * Set up on GitHub Codespaces
   * Set up on your own system
   * Where the tutorials are located in ROHD repo
 
