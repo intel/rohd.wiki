@@ -19,12 +19,19 @@ Phone Conference ID: 617 784 485#
 - Growing contribution
 - Producing video tutorials
 
+### April 5, 2023 @ 8AM Pacific Time
+- Agend TBD
+
 ### March 8, 2023 @ 8AM Pacific Time
 - GitHub Codespace setup for ROHD
+	- Available on ROHD, ROHD-VF, and ROHD Cosim
 - [ROHD Cosim](https://github.com/intel/rohd-cosim) - a package for cosimulation between the ROHD simulator and SystemVerilog simulators.
 - Update on CIRCT integration with ROHD
+	- Open source soon!
 - ROHD tutorials
+	- Available now in `doc/tutorials` on the ROHD repo, ~1 chapter per week written
 - The new ROHD website
+	- New landing page coming with a new repo soon!
 
 ### February 8, 2023 @ 8AM Pacific Time
 - Low attendance due to conflicts
