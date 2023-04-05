@@ -21,11 +21,18 @@ Phone Conference ID: 617 784 485#
 - Growing contribution
 - Producing video tutorials
 
+### May 3, 2023 @ 8AM Pacific Time
+
+- Agenda TBD
+
 ### April 5, 2023 @ 8AM Pacific Time
 
-- The ROHD Hardware Component Library (ROHD-HCL)
-- The new ROHD website repository
+- Opens
+  - New logo
+- [The ROHD Hardware Component Library (ROHD-HCL)](https://github.com/intel/rohd-hcl)
+- The new [ROHD website](https://github.com/intel/rohd-website) repository
   - Migration of ROHD Forum minutes to website
+  - Organization using git subtrees for repo-specific documentation
 
 ### March 8, 2023 @ 8AM Pacific Time
 
