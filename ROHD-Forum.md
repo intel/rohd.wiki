@@ -17,13 +17,20 @@ Phone Conference ID: 617 784 485#
 
 ### Future agenda topics
 
+- SSA in Combinational
+- Arrays and Structures
+- Pair interfaces
 - Discussion on HLS integration with ROHD
 - Growing contribution
 - Producing video tutorials
 
-### May 3, 2023 @ 8AM Pacific Time
+### June 7, 2023 @ 8AM Pacific Time
 
 - Agenda TBD
+
+### May 3, 2023 @ 8AM Pacific Time
+
+- Opens
 
 ### April 5, 2023 @ 8AM Pacific Time
 
