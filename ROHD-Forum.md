@@ -24,9 +24,13 @@ Phone Conference ID: 617 784 485#
 - Growing contribution
 - Producing video tutorials
 
-### June 7, 2023 @ 8AM Pacific Time
+### July 5, 2023 @ 8AM Pacific Time
 
 - Agenda TBD
+
+### June 7, 2023 @ 8AM Pacific Time
+
+- Opens
 
 ### May 3, 2023 @ 8AM Pacific Time
 
