@@ -1,3 +1,14 @@
+**Announcement 7/27/23: The Wiki is going away soon!**
+
+Check out the new [ROHD website](https://intel.github.io/rohd-website/) for the things you used to find here, plus much more!
+
+A couple direct links:
+
+- [ROHD Forum](https://intel.github.io/rohd-website/forum/rohd-forum/)
+- [Tutorials](https://github.com/intel/rohd/tree/main/doc/tutorials)
+
+------------------------
+
 Welcome to the ROHD wiki!
 
 Check out the [ROHD Forum](https://github.com/intel/rohd/wiki/ROHD-Forum)!
